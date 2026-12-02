@@ -13,7 +13,6 @@
       --gold: #e2bf7a;
       --ink: #f5ede4;
       --muted: #bba99f;
-      --accent: #e79ab5;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -22,9 +21,17 @@
       font-family: "Noto Sans KR", sans-serif;
       line-height: 1.65;
       word-break: keep-all;
-      padding: 28px 16px 60px;
+      padding: 24px 16px 60px;
     }
     .wrap { max-width: 520px; margin: 0 auto; }
+    .hero-img {
+      width: 100%;
+      border-radius: 16px;
+      border: 1px solid var(--gold);
+      margin-bottom: 18px;
+      display: block;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
     .studio { font-size: 12px; color: var(--gold); letter-spacing: 0.08em; margin-bottom: 6px; }
     h1 {
       font-family: "Gowun Batang", serif;
@@ -68,6 +75,18 @@
       margin-bottom: 8px;
     }
     .section p { font-size: 14px; color: var(--ink); }
+    .shot-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .shot-grid img {
+      width: 100%;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      display: block;
+    }
     .cta-btn {
       display: block;
       width: 100%;
@@ -80,6 +99,7 @@
       padding: 16px;
       border-radius: 12px;
       margin-top: 24px;
+      box-shadow: 0 4px 14px rgba(226, 191, 122, 0.25);
     }
     footer {
       text-align: center;
@@ -92,6 +112,9 @@
 </head>
 <body>
   <div class="wrap">
+    <!-- 메인 대표 이미지 -->
+    <img class="hero-img" src="대표이미지_ko.png" alt="양아치 영애 길들이기 대표 이미지">
+
     <div class="studio">RED HAIR STUDIO · 부녀 육성 시뮬레이션</div>
     <h1>양아치 영애 길들이기</h1>
     <div class="quote">“아빠, 일정표에 ‘낮잠’이라는 단어 알아?”</div>
@@ -110,6 +133,11 @@
     <div class="section">
       <h2>■ 매달 4주, 직접 짜는 12개월 맞춤 스케줄</h2>
       <p>예법·교양·무용 수업으로 기품을 기를지, 아르바이트로 골드를 벌지 매달 4주의 일정을 배치하세요. 혼자 놀게 두면 돌발 사고 확률이 치솟지만, 아빠와 함께 외출하면 특별한 추억과 유대감이 쌓입니다.</p>
+      <div class="shot-grid">
+        <img src="스크린샷_ko_1_title.png" alt="게임 타이틀 화면">
+        <img src="스크린샷_ko_2_schedule.png" alt="월간 일정표 화면">
+        <img src="스크린샷_ko_4_choice.png" alt="선택지 화면">
+      </div>
     </div>
 
     <div class="section">
